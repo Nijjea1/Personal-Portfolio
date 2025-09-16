@@ -86,7 +86,7 @@ export default function Portfolio() {
             </h1>
             <p className="text-xl text-zinc-400 max-w-[600px]">
               - Student @ McMaster University (B.Eng - Computer Engineering, Co-Op, Class of 2029). <br />
-              - Self-taught developer focused on web/mobile development, embedded systems, and Artificial Intelligence. <br />
+              - Self-taught developer focused on Embedded Systems, Artificial Intelligence, and Software Development. <br />
               - Main Skills: C/C++ · Java · Python · React · Next.js · Arduino/Raspberry Pi.
             </p>
             <div className="flex flex-wrap gap-4 pt-4">
