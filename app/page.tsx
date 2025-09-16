@@ -402,7 +402,7 @@ export default function Portfolio() {
                     <div>
                       <div className="text-sm text-zinc-500">LinkedIn</div>
                       <a 
-                        href="https://www.linkedin.com/in/avneetnijjer" 
+                        href="https://www.linkedin.com/in/avneet-singh-nijjer/" 
                         target="_blank" 
                         rel="noopener noreferrer"
                         className="font-medium hover:text-purple-400 transition-colors"
