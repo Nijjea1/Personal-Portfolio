@@ -82,7 +82,7 @@ export function FloatingNav() {
                   {item.name}
                 </Link>
               ))}
-              <Link href="/resume.pdf" target="_blank" rel="noopener noreferrer">
+              <Link href="/AvneetResume.pdf" target="_blank" rel="noopener noreferrer">
                 <Button
                   size="sm"
                   className="ml-2 bg-gradient-to-r from-purple-500 to-pink-500 hover:from-pink-500 hover:to-purple-500 border-0"
