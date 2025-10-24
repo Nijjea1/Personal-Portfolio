@@ -227,7 +227,7 @@ export default function Portfolio() {
                 </div>
 
                 <div className="mt-8">
-                  <Link href="/AvneetSinghNijjerResume.pdf" target="_blank" rel="noopener noreferrer">
+                  <Link href="/AvneetResume.pdf" target="_blank" rel="noopener noreferrer">
                     <Button className="bg-zinc-800 hover:bg-zinc-700 text-white">View Resume</Button>
                   </Link>
                 </div>
